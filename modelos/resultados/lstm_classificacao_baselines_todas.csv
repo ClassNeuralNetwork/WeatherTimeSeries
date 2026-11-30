@@ -1,0 +1,5 @@
+Estação,Linha de Base,PR-AUC,ROC-AUC,F1-Score,Precisão,Revocação
+Natal/RN (A304),Persistência (t-1h),,,0.5227,0.524,0.5214
+Natal/RN (A304),Aleatório (prevalência),0.0856,0.5,,,
+Petrolina/PE (A307),Persistência (t-1h),,,0.4891,0.4891,0.4891
+Petrolina/PE (A307),Aleatório (prevalência),0.0198,0.5,,,
